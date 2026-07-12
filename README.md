@@ -1,38 +1,33 @@
-# AGjewel GitHub Pages Site
+# AG.jewel Personal Site
 
-This folder contains a minimal static website for GitHub Pages.
+一个面向游戏 Mod 创作者 AG.jewel 的响应式个人主页，用于展示创意工坊作品、开发记录与社区入口。
 
-## Correct GitHub Pages setup
-
-For a user site, the repository name must exactly match the GitHub username:
+## 结构
 
 ```text
-yuban16952.github.io
+blog/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+└── pages/
+    └── friends.html
 ```
 
-The current repository name is:
+## 本地预览
 
-```text
-yvban16952.github.io
+直接打开 `index.html`，或使用任意静态文件服务器：
+
+```bash
+npx http-server . -a 127.0.0.1 -p 4176 -c-1
 ```
 
-That mismatch means GitHub treats it as a normal project repository, not the automatic user-site repository.
+然后访问 `http://127.0.0.1:4176/`。
 
-## Options
+## 内容修改
 
-1. Rename the repository to `yuban16952.github.io`.
-2. Or keep `yvban16952.github.io` and enable Pages under repository Settings, using the `main` branch and `/root`.
-
-After publishing, the likely URLs are:
-
-```text
-https://yuban16952.github.io/
-```
-
-for the correctly named user site, or:
-
-```text
-https://yuban16952.github.io/yvban16952.github.io/
-```
-
-for a project Pages site.
+- 主页内容：`index.html`
+- 全站样式：`css/style.css`
+- 导航、滚动与动效：`js/main.js`
+- 友链页面：`pages/friends.html`
